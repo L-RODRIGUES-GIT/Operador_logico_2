@@ -1,0 +1,2 @@
+# Operador_logico_2
+Operardor_logico_em_c
